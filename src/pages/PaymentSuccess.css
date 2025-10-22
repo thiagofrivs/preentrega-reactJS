@@ -1,0 +1,184 @@
+.payment-success {
+  min-height: calc(100vh - 140px);
+  margin-top: -70px;
+  padding-top: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.payment-success-content {
+  text-align: center;
+  max-width: 600px;
+  padding: 40px 20px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.success-icon {
+  font-size: 5rem;
+  margin-bottom: 20px;
+  animation: bounce 1s ease-in-out;
+}
+
+.success-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #28a745;
+  margin: 0 0 20px 0;
+}
+
+.success-message {
+  margin-bottom: 30px;
+}
+
+.success-message p {
+  font-size: 1.1rem;
+  color: #666;
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+.order-summary {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  border-left: 4px solid #28a745;
+}
+
+.order-summary h3 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 1.3rem;
+}
+
+.order-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.total-amount {
+  color: #28a745;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.success-actions {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.continue-shopping-btn,
+.home-btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.continue-shopping-btn {
+  background: #28a745;
+  color: white;
+}
+
+.continue-shopping-btn:hover {
+  background: #218838;
+  transform: translateY(-2px);
+}
+
+.home-btn {
+  background: #2c5aa0;
+  color: white;
+}
+
+.home-btn:hover {
+  background: #1e3f73;
+  transform: translateY(-2px);
+}
+
+.success-info {
+  text-align: left;
+  background: #e8f5e8;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid #28a745;
+}
+
+.success-info h4 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.success-info ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #666;
+}
+
+.success-info li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
+
+@media (max-width: 768px) {
+  .payment-success {
+    margin-top: -60px;
+    padding-top: 60px;
+    padding: 20px;
+  }
+  
+  .payment-success-content {
+    padding: 30px 16px;
+  }
+  
+  .success-icon {
+    font-size: 4rem;
+  }
+  
+  .success-title {
+    font-size: 2rem;
+  }
+  
+  .success-actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .continue-shopping-btn,
+  .home-btn {
+    width: 100%;
+    text-align: center;
+  }
+  
+  .success-info {
+    text-align: center;
+  }
+  
+  .success-info ul {
+    text-align: left;
+  }
+}
