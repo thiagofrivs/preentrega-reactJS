@@ -37,7 +37,7 @@ const AdminLogin = () => {
     <div className="admin-login">
       <div className="admin-login-container">
         <div className="admin-login-header">
-          <h1>🔐 Panel de Administración</h1>
+          <h1>🔐 Panel de Administración - Tiendástica</h1>
           <p>Acceso restringido para administradores</p>
         </div>
 

@@ -15,7 +15,7 @@ const Layout = ({ children }) => {
       </main>
       
       <footer className="footer">
-        <p>&copy; 2024 Mi eCommerce. Todos los derechos reservados.</p>
+        <p>&copy; 2024 Tiendástica. Todos los derechos reservados.</p>
       </footer>
       
       <Notification

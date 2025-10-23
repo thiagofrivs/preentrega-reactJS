@@ -17,7 +17,7 @@ const PaymentSuccess = () => {
         <h1 className="success-title">¡Pago Procesado con Éxito!</h1>
         
         <div className="success-message">
-          <p>Tu pedido ha sido procesado correctamente.</p>
+          <p>Tu pedido ha sido procesado correctamente en Tiendástica.</p>
           <p>Recibirás un email de confirmación en breve.</p>
         </div>
         

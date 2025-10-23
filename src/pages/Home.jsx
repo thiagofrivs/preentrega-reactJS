@@ -6,7 +6,7 @@ const Home = () => {
     <div className="home">
       <section className="hero">
         <div className="hero-content">
-          <h1>Bienvenido a Mi eCommerce</h1>
+          <h1>Bienvenido a Tiendástica</h1>
           <p>Descubre los mejores productos con los mejores precios</p>
           <Link to="/products" className="cta-button">
             Ver Productos

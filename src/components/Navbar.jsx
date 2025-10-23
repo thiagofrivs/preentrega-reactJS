@@ -15,7 +15,7 @@ const Navbar = () => {
       <div className="navbar-brand">
         <Link to="/" className="brand-link">
           <span className="brand-icon">🛒</span>
-          <span className="brand-text">Mi eCommerce</span>
+          <span className="brand-text">Tiendástica</span>
         </Link>
       </div>
       

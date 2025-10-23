@@ -36,7 +36,7 @@ const AdminPanel = () => {
     <div className="admin-panel">
       <div className="admin-header">
         <div className="admin-header-content">
-          <h1>🛠️ Panel de Administración</h1>
+          <h1>🛠️ Panel de Administración - Tiendástica</h1>
           <div className="admin-actions">
             <button onClick={handleLogout} className="logout-button">
               🚪 Cerrar Sesión
